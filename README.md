@@ -1,5 +1,5 @@
 # detector-gestos-emociones-meme-
-Aplicación modular en Python que combina OpenCV, DeepFace y MediaPipe para detectar en tiempo real emociones faciales, movimientos y gestos de manos personalizados con memes :D .
+Aplicación modular en Python que combina OpenCV, DeepFace y MediaPipe para detectar en tiempo real emociones faciales, movimientos y gestos de manos personalizados con memes :D 
 
 Para poner a funcionar el proyecto desde cero, solo tienes que abrir la carpeta en VS Code, abrir la terminal y seguir estos pasos:
 
